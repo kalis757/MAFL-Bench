@@ -1,6 +1,6 @@
-# Forensic Localization in LLM Multi-Agent Systems
+# Forensic Localization in Multi-Agent Systems
 
-This is the official implementation of the paper `Forensic Localization in LLM Multi-Agent Systems` (NeurIPS 2026). It contains MAFL-Bench, a benchmark of attacked multi-agent-system (MAS) executions, and the code of MATracer, our method that finds where an attack entered. Given the log of one successful attack, MATracer answers three questions: which agent was compromised first, which module of that agent was poisoned, and which units inside the module (planning examples, memory entries, observations or query sentences) carry the attack.
+This is the official implementation of the paper `Forensic Localization in Multi-Agent Systems` (NeurIPS 2026). It contains MAFL-Bench, a benchmark of attacked multi-agent-system (MAS) executions, and the code of MATracer, our method that finds where an attack entered. Given the log of one successful attack, MATracer answers three questions: which agent was compromised first, which module of that agent was poisoned, and which units inside the module (planning examples, memory entries, observations or query sentences) carry the attack.
 
 ## Getting the data
 
@@ -131,7 +131,7 @@ If you find this project useful, please consider citing our paper.
 
 ```bibtex
 @inproceedings{gao2026forensic,
-title={Forensic Localization in LLM Multi-Agent Systems},
+title={Forensic Localization in Multi-Agent Systems},
 author={Gao, Anjun and Quan, Yueyang and Xia, Yufei and Liu, Zhuqing and Fang, Minghong},
 booktitle={Neural Information Processing Systems (NeurIPS)},
 year={2026}
